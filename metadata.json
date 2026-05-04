@@ -1,0 +1,6 @@
+{
+  "name": "Girly Journal PDF Download",
+  "description": "A girly styled website to download journaling PDFs. Saves user data to Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
